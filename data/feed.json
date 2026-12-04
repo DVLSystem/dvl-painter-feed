@@ -1,5 +1,18 @@
 [
   {
+    "id": "yt-IJ2V-r31iCA",
+    "painterId": "angel-giraldez",
+    "painterName": "Angel Giraldez",
+    "source": "YouTube",
+    "title": "How to Paint ICE & LAVA Bases – Made Easy!",
+    "url": "https://www.youtube.com/watch?v=IJ2V-r31iCA",
+    "thumbnail": "https://i.ytimg.com/vi/IJ2V-r31iCA/hqdefault.jpg",
+    "publishedAt": "2026-12-03T18:15:23+00:00",
+    "tags": [
+      "Tutorial"
+    ]
+  },
+  {
     "id": "yt-O_UiR0MJja8",
     "painterId": "jose-da-vinci",
     "painterName": "Jose Da Vinci",
@@ -64,11 +77,13 @@
     "painterId": "jose-da-vinci",
     "painterName": "Jose Da Vinci",
     "source": "YouTube",
-    "title": "I Spent 30 Hours Painting This 3 cm Mandalorian",
+    "title": "Painting The Mandalorian: From Rough Start to Beskar Steel",
     "url": "https://www.youtube.com/watch?v=zvKK5ZCyeD0",
     "thumbnail": "https://i.ytimg.com/vi/zvKK5ZCyeD0/hqdefault.jpg",
     "publishedAt": "2026-11-24T18:30:39+00:00",
-    "tags": []
+    "tags": [
+      "Steel"
+    ]
   },
   {
     "id": "yt-Wr0jdQdV_FA",
@@ -567,19 +582,6 @@
     "url": "https://www.youtube.com/watch?v=JgiUcTE82Lw",
     "thumbnail": "https://i.ytimg.com/vi/JgiUcTE82Lw/hqdefault.jpg",
     "publishedAt": "2026-06-18T17:17:44+00:00",
-    "tags": [
-      "Tutorial"
-    ]
-  },
-  {
-    "id": "yt-rpJP3pk1wHM",
-    "painterId": "angel-giraldez",
-    "painterName": "Angel Giraldez",
-    "source": "YouTube",
-    "title": "How to Paint Skaven for Warhammer 🐀",
-    "url": "https://www.youtube.com/watch?v=rpJP3pk1wHM",
-    "thumbnail": "https://i.ytimg.com/vi/rpJP3pk1wHM/hqdefault.jpg",
-    "publishedAt": "2026-06-11T17:15:19+00:00",
     "tags": [
       "Tutorial"
     ]
@@ -1191,7 +1193,7 @@
     "painterId": "sergio-calvo",
     "painterName": "Sergio Calvo",
     "source": "YouTube",
-    "title": "40 Hours Later... This Crocodile Came to Life",
+    "title": "235 HOURS Painting This Crocodile… It Looks Straight Out of GTA VI! | RELAXING ART",
     "url": "https://www.youtube.com/watch?v=ftM9GLJgY8s",
     "thumbnail": "https://i.ytimg.com/vi/ftM9GLJgY8s/hqdefault.jpg",
     "publishedAt": null,
