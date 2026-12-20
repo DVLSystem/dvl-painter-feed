@@ -1,5 +1,18 @@
 [
   {
+    "id": "yt-EGNsHeUHiKg",
+    "painterId": "jose-da-vinci",
+    "painterName": "Jose Da Vinci",
+    "source": "YouTube",
+    "title": "How to Paint Fire Without It Looking Flat | StarCraft Firebat",
+    "url": "https://www.youtube.com/watch?v=EGNsHeUHiKg",
+    "thumbnail": "https://i.ytimg.com/vi/EGNsHeUHiKg/hqdefault.jpg",
+    "publishedAt": "2026-12-20T17:00:16+00:00",
+    "tags": [
+      "Tutorial"
+    ]
+  },
+  {
     "id": "yt-W3y0CnqlsRE",
     "painterId": "angel-giraldez",
     "painterName": "Angel Giraldez",
@@ -997,19 +1010,6 @@
     "thumbnail": "https://i.ytimg.com/vi/cWIn_6tCE7E/hqdefault.jpg",
     "publishedAt": null,
     "tags": []
-  },
-  {
-    "id": "yt-yhQnC3B4HB8",
-    "painterId": "jose-da-vinci",
-    "painterName": "Jose Da Vinci",
-    "source": "YouTube",
-    "title": "Unleash the Dark: Steps to Paint a Stunning Grimdark Space Marine",
-    "url": "https://www.youtube.com/watch?v=yhQnC3B4HB8",
-    "thumbnail": "https://i.ytimg.com/vi/yhQnC3B4HB8/hqdefault.jpg",
-    "publishedAt": null,
-    "tags": [
-      "Space Marine"
-    ]
   },
   {
     "id": "yt-FXmkShlTnCg",
