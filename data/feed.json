@@ -1,5 +1,29 @@
 [
   {
+    "id": "yt-aZb9Iq5DvkU",
+    "painterId": "sergio-calvo",
+    "painterName": "Sergio Calvo",
+    "source": "YouTube",
+    "title": "I Spent 340 HOURS Creating a MINIATURE MASTERPIECE | RELAXING ART",
+    "url": "https://www.youtube.com/watch?v=aZb9Iq5DvkU",
+    "thumbnail": "https://i.ytimg.com/vi/aZb9Iq5DvkU/hqdefault.jpg",
+    "publishedAt": "2026-12-23T19:30:27+00:00",
+    "tags": []
+  },
+  {
+    "id": "yt-KME5yfOxdzE",
+    "painterId": "angel-giraldez",
+    "painterName": "Angel Giraldez",
+    "source": "YouTube",
+    "title": "How to paint a MS-06 Zaku II / MS-06 ザクIIの塗装方法",
+    "url": "https://www.youtube.com/watch?v=KME5yfOxdzE",
+    "thumbnail": "https://i.ytimg.com/vi/KME5yfOxdzE/hqdefault.jpg",
+    "publishedAt": "2026-12-23T18:15:17+00:00",
+    "tags": [
+      "Tutorial"
+    ]
+  },
+  {
     "id": "yt-EGNsHeUHiKg",
     "painterId": "jose-da-vinci",
     "painterName": "Jose Da Vinci",
@@ -588,17 +612,6 @@
     "tags": [
       "Tutorial"
     ]
-  },
-  {
-    "id": "yt-gJ7w5SZlncY",
-    "painterId": "angel-giraldez",
-    "painterName": "Angel Giraldez",
-    "source": "YouTube",
-    "title": "Painting a Goblin Tank Like a Pro",
-    "url": "https://www.youtube.com/watch?v=gJ7w5SZlncY",
-    "thumbnail": "https://i.ytimg.com/vi/gJ7w5SZlncY/hqdefault.jpg",
-    "publishedAt": "2026-07-02T17:15:09+00:00",
-    "tags": []
   },
   {
     "id": "yt-9E8TStNnSmk",
@@ -1471,20 +1484,6 @@
     "title": "GOLDEN DEMON Ready? Painting a WARHAMMER 40K miniature | Relaxing Diorama",
     "url": "https://www.youtube.com/watch?v=g9WV3qmmxm0",
     "thumbnail": "https://i.ytimg.com/vi/g9WV3qmmxm0/hqdefault.jpg",
-    "publishedAt": null,
-    "tags": [
-      "Space Marine",
-      "Gold"
-    ]
-  },
-  {
-    "id": "yt-r1hYuNv5loY",
-    "painterId": "sergio-calvo",
-    "painterName": "Sergio Calvo",
-    "source": "YouTube",
-    "title": "How EPOXY RESIN almost RUINED the BEST Space Marine I've PAINTED | GOLDEN DEMON",
-    "url": "https://www.youtube.com/watch?v=r1hYuNv5loY",
-    "thumbnail": "https://i.ytimg.com/vi/r1hYuNv5loY/hqdefault.jpg",
     "publishedAt": null,
     "tags": [
       "Space Marine",
