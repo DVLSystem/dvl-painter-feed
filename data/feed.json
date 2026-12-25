@@ -1,5 +1,18 @@
 [
   {
+    "id": "yt-i0jQ024FlkA",
+    "painterId": "jose-da-vinci",
+    "painterName": "Jose Da Vinci",
+    "source": "YouTube",
+    "title": "Edge Highlighting for Beginners: How to Paint Thin, Clean Lines",
+    "url": "https://www.youtube.com/watch?v=i0jQ024FlkA",
+    "thumbnail": "https://i.ytimg.com/vi/i0jQ024FlkA/hqdefault.jpg",
+    "publishedAt": "2026-12-25T21:00:06+00:00",
+    "tags": [
+      "Tutorial"
+    ]
+  },
+  {
     "id": "yt-aZb9Iq5DvkU",
     "painterId": "sergio-calvo",
     "painterName": "Sergio Calvo",
@@ -1010,17 +1023,6 @@
     "title": "Mastering the Art of Painting an Infinity Miniature Step by Step",
     "url": "https://www.youtube.com/watch?v=bf81pzaorao",
     "thumbnail": "https://i.ytimg.com/vi/bf81pzaorao/hqdefault.jpg",
-    "publishedAt": null,
-    "tags": []
-  },
-  {
-    "id": "yt-cWIn_6tCE7E",
-    "painterId": "jose-da-vinci",
-    "painterName": "Jose Da Vinci",
-    "source": "YouTube",
-    "title": "ULTIMATE CHALLENGE ❤️ Painting a FATEFORGE Miniature (Only Brush)",
-    "url": "https://www.youtube.com/watch?v=cWIn_6tCE7E",
-    "thumbnail": "https://i.ytimg.com/vi/cWIn_6tCE7E/hqdefault.jpg",
     "publishedAt": null,
     "tags": []
   },
